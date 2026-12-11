@@ -290,7 +290,7 @@ body{background-color:var(--bg);background-image:
     <div class="fact"><b>200</b><span>members in the Young Life organization I lead at U of A</span></div>
   </div>
   <div class="hubs">
-    <button class="hubcard" data-go="projects"><span class="label">Projects</span><b>Supplier Retail Performance, Studio Performance Analytics, Hedgerow, NWA Grocery &amp; Retail Access</b><span>Dashboards, ETL and the work behind them</span></button>
+    <button class="hubcard" data-go="projects"><span class="label">Projects</span><b>NWA Grocery &amp; Retail Access, Supplier Retail Performance, Studio Performance Analytics, Hedgerow</b><span>Dashboards, ETL and the work behind them</span></button>
     <button class="hubcard" data-go="resume"><span class="label">Resume</span><b>Experience, education, skills</b><span>The short version on one page</span></button>
   </div>
   <h2 class="sec">About</h2>
@@ -305,6 +305,21 @@ body{background-color:var(--bg);background-image:
   <h2 class="pagetitle">Projects</h2>
   <p class="pagesub">Select a project to see the details.</p>
   <div class="cards">
+    <article class="pcard">
+      <span class="status">2026 · GIS + location analytics</span>
+      <h3>Grocery &amp; Retail Access in Northwest Arkansas</h3>
+      <p>How far people in Benton and Washington counties live from a full grocery store, and where new stores would reach the most underserved residents.</p>
+      <div class="tags"><span class="chip">Python</span><span class="chip">GeoPandas</span><span class="chip">GIS</span></div>
+      <button class="btn" data-detail="p5">View details</button>
+      <div class="detail" id="p5" hidden>
+        <span class="status">2026 · GIS + location analytics</span>
+        <h3>Grocery &amp; Retail Access in Northwest Arkansas</h3>
+        <p>A spatial analysis of grocery access in Benton and Washington counties, built on public Census and OpenStreetMap data.</p>
+        <ul class="lines"><li>Question: which neighborhoods are far from a full grocery store, and where would a new store reach the most people who lack good access today?</li><li>154,627 residents (27.6%) live farther from a full grocery store than the USDA cutoff. Measured along roads, 300,578 (53.6%) do.</li><li>The gap comes from growth, not poverty: all 45 low-access tracts are urban and sit on fast-growing suburban edges, with a poverty rate (10.1%) just under the two-county rate (10.7%).</li><li>Ten candidate store sites would bring 76,477 underserved residents within a mile of a store.</li><li>Method: USDA food-access definitions, a driving-distance check over the road network, and a Huff gravity model for where shoppers at the top sites would come from.</li></ul>
+        <div class="tags"><span class="chip">Python</span><span class="chip">GeoPandas</span><span class="chip">GIS</span><span class="chip">Network analysis</span><span class="chip">Leaflet</span><span class="chip">3D (WebGL)</span></div>
+        <div class="cta"><a class="btn primary" href="https://maxhdodson.github.io/nwa-retail-access/" target="_blank" rel="noopener noreferrer">Live map</a><a class="btn" href="https://maxhdodson.github.io/nwa-retail-access/3d/" target="_blank" rel="noopener noreferrer">3D view</a><a class="btn" href="https://github.com/maxhdodson/nwa-retail-access" target="_blank" rel="noopener noreferrer">GitHub Repo</a></div>
+      </div>
+    </article>
     <article class="pcard">
       <span class="status">2026 · Built end to end</span>
       <h3>Studio Performance Analytics</h3>
@@ -360,23 +375,6 @@ body{background-color:var(--bg);background-image:
         <p>Early-stage travel startup founded by Ryan Cochran. I led the build and release of most of the product.</p>
         <ul class="lines"><li>Led the build of gyrotravels.com, an AI travel planner that turns a family's preferences into a complete vacation (live-priced flights, hotels, a day-by-day itinerary, and a trip calendar) with one all-in price.</li><li>Built the AI planning engine that researches destinations and creates itineraries fitted to each family's needs (accessibility, allergies, young children, travel advisories), replacing hours of planning across many websites.</li><li>Built the trip hub: booking checklist with direct links, 50 ready-made trips priced for five family sizes, and an AI travel assistant that answers questions from the family's own bookings during the trip.</li><li>Delivered about 80% of the product's code changes by directing a team of 29 AI coding agents; wrote pricing and unit-economics analysis for the founder's launch decision.</li></ul>
         <a class="extlink" href="https://gyrotravels.com" target="_blank" rel="noopener noreferrer">gyrotravels.com</a>
-      </div>
-    </article>
-    <article class="pcard">
-      <span class="status">In progress · GIS project</span>
-      <h3>Grocery &amp; Retail Access in Northwest Arkansas</h3>
-      <p>A map-based look at how easily neighborhoods across Northwest Arkansas can reach grocery stores and everyday retail.</p>
-      <!-- TODO-FINDINGS: confirm the tool chips once the project is done -->
-      <div class="tags"><span class="chip">GIS</span><span class="chip">Spatial analysis</span><span class="chip">Mapping</span></div>
-      <button class="btn" data-detail="p5">View details</button>
-      <div class="detail" id="p5" hidden>
-        <span class="status">In progress · GIS project</span>
-        <h3>Grocery &amp; Retail Access in Northwest Arkansas</h3>
-        <p>A map-based look at how easily neighborhoods across Northwest Arkansas can reach grocery stores and everyday retail.</p>
-        <!-- TODO-FINDINGS: replace these placeholder lines with the real findings and numbers -->
-        <ul class="lines"><li>Question: [TODO-FINDINGS: the question the project answers]</li><li>Data and method: [TODO-FINDINGS: sources and the access measure used]</li><li>Key finding: [TODO-FINDINGS: main result with numbers]</li><li>What it means: [TODO-FINDINGS: takeaway for the region]</li></ul>
-        <div class="tags"><span class="chip">GIS</span><span class="chip">Spatial analysis</span><span class="chip">Mapping</span></div>
-        <div class="cta"><a class="btn primary" href="https://maxhdodson.github.io/nwa-retail-access/" target="_blank" rel="noopener noreferrer">Live map</a><a class="btn" href="https://github.com/maxhdodson/nwa-retail-access" target="_blank" rel="noopener noreferrer">GitHub Repo</a></div>
       </div>
     </article>
   </div>

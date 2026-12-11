@@ -227,6 +227,30 @@ ul.lines li{border-top:1px solid var(--line);padding:9px 0;margin:0;font-size:14
 .banner{text-align:center}
 .grid{display:block}
 
+/* ---- left-aligned content (2026-12-11): center only the home hero and page headers ---- */
+.pane{text-align:left}
+.hero{text-align:center}
+.pagetitle,.pagesub,h2.sec{text-align:center}
+.nav-in{justify-content:space-between}
+.about{text-align:left}
+.skills{justify-content:flex-start;max-width:62ch;margin-inline:auto}
+.fact,.hubcard{text-align:left;align-items:flex-start}
+.pcard{align-items:flex-start;text-align:left}
+.pcard .tags,.modalbox .tags{justify-content:flex-start}
+.pcard .cta,.modalbox .cta{justify-content:flex-start;margin-top:8px}
+ul.lines{text-align:left}
+ul.lines li{position:relative;padding-left:1.1em}
+ul.lines li::before{content:"";position:absolute;left:.15em;top:calc(9px + .72em);width:5px;height:5px;border-radius:50%;background:var(--accent)}
+.modalbox{width:min(620px,100%);text-align:left;align-items:stretch;padding:30px 28px}
+.modalbox .detail{align-items:flex-start}
+.modalbox .detail p,.modalbox ul.lines{max-width:68ch}
+.modalbox #pclose{align-self:flex-start}
+.tr-head{align-items:flex-start;text-align:left}
+.sync,.toolbar,.stats,.pipe{justify-content:flex-start}
+.stat{text-align:left}
+.side{margin:0 0 22px;text-align:left}
+.na-item,.banner{text-align:left}
+
 /* ---- subtle gradients (CSS only) ---- */
 :root{--g-edge:linear-gradient(160deg,color-mix(in srgb,var(--accent) 42%,var(--line)),var(--line) 42%,color-mix(in srgb,var(--violet) 30%,var(--line)))}
 body{background-color:var(--bg);background-image:
